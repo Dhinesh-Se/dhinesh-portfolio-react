@@ -9,8 +9,9 @@ NAME: Dhinesh V
 EMAIL: javadevdhinesh@gmail.com | PHONE: 8754447528 | LOCATION: Coimbatore, India
 LINKEDIN: linkedin.com/in/dhineshse | GITHUB: github.com/Dhinesh-Se
 
-CURRENT ROLE: Software Engineer at Ernst & Young (EY) — Feb 2026 to Present
-PREVIOUS ROLE: Junior Associate / Full Stack Developer at KGISL Technologies — Dec 2022 to Jan 2026
+CURRENT ROLE: DevSecOps Full Stack Security Engineer at Ford Motor Company (Ford Business Solutions) — Dec 2026 to Present
+PREVIOUS ROLE: Senior Software Engineer at Ernst & Young (EY) — Feb 2026 to Dec 2026
+EARLIER ROLE: Junior Associate / Full Stack Developer at KGISL Technologies — Dec 2022 to Feb 2026
 
 SKILLS:
 - Frontend: Angular (v12+), TypeScript, JavaScript ES6+, HTML5, CSS3, Bootstrap, AngularJS
