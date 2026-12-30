@@ -841,7 +841,7 @@ export default function Portfolio(){
                   </div>
                 </div>
               ))}
-              <button data-hover onClick={()=>document.getElementById("architecture")?.scrollIntoView({behavior:"smooth"})} className="btn btn-outline" style={{marginTop:14,fontSize:10,padding:"7px 12px",width:"100%",justifyContent:"center"}}>See it applied — Pfizer platform ↓</button>
+              <button data-hover onClick={()=>{const b=document.getElementById("arch-diagram-toggle");if(b&&b.getAttribute("aria-expanded")==="false")b.click();document.getElementById("architecture")?.scrollIntoView({behavior:"smooth"});}} className="btn btn-outline" style={{marginTop:14,fontSize:10,padding:"7px 12px",width:"100%",justifyContent:"center"}}>See it applied — Pfizer platform ↓</button>
             </div>
           </FadeIn>
         </div>
@@ -924,7 +924,7 @@ export default function Portfolio(){
                   ))}
                 </ul>
                 {p.name.startsWith("Pharmaceutical")&&(
-                  <button data-hover onClick={()=>document.getElementById("architecture")?.scrollIntoView({behavior:"smooth"})} className="btn btn-outline" style={{marginTop:16,fontSize:11,padding:"8px 14px"}}>View architecture ↓</button>
+                  <button data-hover onClick={()=>{const b=document.getElementById("arch-diagram-toggle");if(b&&b.getAttribute("aria-expanded")==="false")b.click();document.getElementById("architecture")?.scrollIntoView({behavior:"smooth"});}} className="btn btn-outline" style={{marginTop:16,fontSize:11,padding:"8px 14px"}}>View architecture ↓</button>
                 )}
               </TiltCard>
             </FadeIn>
