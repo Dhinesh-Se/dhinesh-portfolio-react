@@ -783,7 +783,7 @@ export default function Portfolio(){
           </h1>
           <div style={{display:"flex",alignItems:"center",gap:14,marginBottom:20,flexWrap:"wrap"}}>
             <div style={{width:36,height:2,background:ACC,flexShrink:0}}/>
-            <p style={{fontSize:"clamp(12px,1.8vw,15px)",color:"#B4BACC",letterSpacing:".08em",textTransform:"uppercase"}}>
+            <p style={{fontSize:"clamp(12px,1.8vw,15px)",color:"#B4BACC",letterSpacing:".08em",textTransform:"uppercase",maxWidth:"min(100%,780px)"}}>
               DevSecOps Full Stack Security Engineer <span style={{color:ACC}}>@</span> Ford Motor Company · Distributed Systems & Architecture
             </p>
           </div>
