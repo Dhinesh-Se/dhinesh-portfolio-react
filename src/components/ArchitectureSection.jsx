@@ -140,6 +140,15 @@ const Down = () => <div className="arch-down" aria-hidden="true">▼</div>;
 
 export default function ArchitectureSection({ ACC, FadeIn }) {
   const [mode, setMode] = useState("3d");
+  const [expanded, setExpanded] = useState(false);
+  const toggleExpanded = () => {
+    if (expanded) {
+      setExpanded(false);
+      document.getElementById("architecture")?.scrollIntoView({ behavior: "smooth", block: "start" });
+    } else {
+      setExpanded(true);
+    }
+  };
   const Wrap = FadeIn || (({ children }) => <div>{children}</div>);
   return (
     <section id="architecture" className={"mode-" + mode} style={{ padding: "80px clamp(20px,7vw,120px)" }}>
@@ -175,6 +184,9 @@ export default function ArchitectureSection({ ACC, FadeIn }) {
           .mode-3d .arch-2d{display:none;}
           .arch-toggle{display:inline-flex;}
         }
+        .arch-reveal{display:grid;grid-template-rows:0fr;opacity:0;visibility:hidden;transition:grid-template-rows .45s ease,opacity .35s ease,visibility 0s linear .45s;pointer-events:none;}
+        .arch-reveal.on{grid-template-rows:1fr;opacity:1;visibility:visible;transition:grid-template-rows .45s ease,opacity .35s ease,visibility 0s linear 0s;pointer-events:auto;}
+        .arch-reveal-inner{overflow:hidden;min-height:0;}
         .arch-dec{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px;margin-top:34px;}
         @media(max-width:1000px){.arch-svc-grid{grid-template-columns:repeat(3,minmax(0,1fr));}}
         @media(max-width:768px){
@@ -189,14 +201,26 @@ export default function ArchitectureSection({ ACC, FadeIn }) {
         <p style={{ color: "#9A9AAC", fontSize: 13, lineHeight: 1.8, maxWidth: 760, marginBottom: 12 }}>
           High-level architecture of the Pharmaceutical Inventory Management System (client: Pfizer, delivered at EY GDS): seven microservices on Kubernetes, event-driven through Apache Kafka, each with its own PostgreSQL database, behind an OAuth 2.0 / RBAC secured API gateway.
         </p>
-        <div style={{ display: "flex", flexWrap: "wrap", gap: 8, marginBottom: 30 }}>
+        <div style={{ display: "flex", flexWrap: "wrap", gap: 8, marginBottom: 22 }}>
           {["7 microservices", "Kafka events", "Redis cache", "DB per service", "Kubernetes"].map((s) => (
             <span key={s} className="tag">{s}</span>
           ))}
-          <button type="button" data-hover className="btn btn-outline arch-toggle" style={{ fontSize: 10, padding: "4px 12px", marginLeft: "auto" }} onClick={() => setMode((m) => (m === "3d" ? "2d" : "3d"))}>{mode === "3d" ? "Switch to flat view" : "Switch to 3D view"}</button>
+        </div>
+        <div style={{ display: "flex", flexWrap: "wrap", gap: 12, alignItems: "center", marginBottom: expanded ? 28 : 4 }}>
+          <button id="arch-diagram-toggle" type="button" data-hover aria-expanded={expanded} aria-controls="arch-diagram" className="btn btn-primary" onClick={toggleExpanded}>
+            {expanded ? "Hide the diagram ↑" : "View the architecture diagram ↓"}
+          </button>
+          {expanded && (
+            <button type="button" data-hover className="btn btn-outline arch-toggle" style={{ fontSize: 10, padding: "8px 14px" }} onClick={() => setMode((m) => (m === "3d" ? "2d" : "3d"))}>{mode === "3d" ? "Switch to flat view" : "Switch to 3D view"}</button>
+          )}
+          <span style={{ color: "#8F8FA2", fontSize: 11, lineHeight: 1.6 }}>
+            {expanded ? "Seven layers: clients, edge and security, the services, Kafka, data, integration, infrastructure." : "Seven layers, from the client apps down to infrastructure. Opens in place."}
+          </span>
         </div>
       </Wrap>
 
+      <div className={"arch-reveal" + (expanded ? " on" : "")} id="arch-diagram" aria-hidden={!expanded}>
+        <div className="arch-reveal-inner">
       <Wrap delay={0.05}>
         <IsoStack ACC={ACC} />
         <div className="arch-2d">
@@ -254,6 +278,8 @@ export default function ArchitectureSection({ ACC, FadeIn }) {
           </Layer>
         </div>
       </Wrap>
+        </div>
+      </div>
 
       <Wrap delay={0.1}>
         <div className="arch-dec">
