@@ -756,7 +756,7 @@ export default function Portfolio(){
         }
         .pulse{animation:pulse 2s infinite;}
         .float{animation:float 4s ease-in-out infinite;}
-        @media(max-width:768px){.hide-mobile{display:none!important;}.btn{padding:10px 16px;font-size:11px;}.section-h{font-size:clamp(24px,7.6vw,38px);letter-spacing:-.005em;}}
+        @media(max-width:768px){.hide-mobile{display:none!important;}.btn{padding:10px 16px;font-size:11px;}.section-h{font-size:clamp(22px,6.4vw,34px);letter-spacing:-.01em;overflow-wrap:normal;}}
         .hero-3d-desktop{display:none;}
         @media(min-width:1200px){.hero-3d-desktop{display:block;position:absolute;right:clamp(24px,5vw,96px);top:50%;transform:translateY(-54%);z-index:1;}}
         @media(min-width:769px){.hide-desktop{display:none!important;}}
