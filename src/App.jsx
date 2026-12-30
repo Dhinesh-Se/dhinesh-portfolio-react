@@ -709,7 +709,7 @@ export default function Portfolio(){
         .card:hover{border-color:rgba(255,230,0,.32);box-shadow:0 0 28px rgba(255,230,0,.06);}
         .tag{display:inline-block;padding:3px 9px;background:rgba(255,230,0,.07);border:1px solid rgba(255,230,0,.22);color:${ACC};font-size:10px;letter-spacing:.07em;border-radius:3px;}
         .section-label{font-size:10px;letter-spacing:.22em;color:${ACC};text-transform:uppercase;}
-        .section-h{font-family:'Syne',sans-serif;font-weight:800;font-size:clamp(28px,5vw,52px);line-height:1.05;color:#E8E8F0;}
+        .section-h{font-family:'Syne',sans-serif;font-weight:800;font-size:clamp(26px,5vw,52px);line-height:1.05;color:#E8E8F0;overflow-wrap:break-word;}
         .btn{display:inline-flex;align-items:center;gap:7px;padding:11px 22px;font-family:'DM Mono',monospace;font-size:12px;letter-spacing:.1em;text-transform:uppercase;border-radius:3px;border:2px solid;transition:all .22s;text-decoration:none;}
         .btn-primary{background:${ACC};color:#080810;border-color:${ACC};font-weight:500;}
         .btn-primary:hover{background:transparent;color:${ACC};}
@@ -756,7 +756,7 @@ export default function Portfolio(){
         }
         .pulse{animation:pulse 2s infinite;}
         .float{animation:float 4s ease-in-out infinite;}
-        @media(max-width:768px){.hide-mobile{display:none!important;}.btn{padding:10px 16px;font-size:11px;}}
+        @media(max-width:768px){.hide-mobile{display:none!important;}.btn{padding:10px 16px;font-size:11px;}.section-h{font-size:clamp(24px,7.6vw,38px);letter-spacing:-.005em;}}
         .hero-3d-desktop{display:none;}
         @media(min-width:1200px){.hero-3d-desktop{display:block;position:absolute;right:clamp(24px,5vw,96px);top:50%;transform:translateY(-54%);z-index:1;}}
         @media(min-width:769px){.hide-desktop{display:none!important;}}
