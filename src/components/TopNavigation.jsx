@@ -183,7 +183,7 @@ export default function TopNavigation({
         </div>
       </nav>
 
-      {isMobile && !menuOpen && (
+      {isMobile && !menuOpen && !scrolled && (
         <div style={{ position: "fixed", top: 64, left: 16, right: 16, zIndex: 180 }}>
           <MovieTicker quotes={quotes} accentColor={accentColor} />
         </div>

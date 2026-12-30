@@ -23,8 +23,11 @@ const SKILLS = [
 ];
 
 const EXPERIENCES = [
-  { company:"Ernst & Young (EY)", role:"Senior Software Engineer", period:"Feb 2026 – Present", location:"Coimbatore, India", color:ACC,
-    desc:"Design and build 6+ Java 21 / Spring Boot microservices and distributed systems with Swagger/OpenAPI REST APIs, plus Angular 18 front-end features, on Microsoft Azure with CI/CD through Azure DevOps. Prototype automation with Azure AI Foundry and agentic AI.",
+  { company:"Ford Motor Company (Ford Business Solutions)", role:"DevSecOps Full Stack Security Engineer", period:"Dec 2026 – Present", location:"Chennai, India", color:ACC,
+    desc:"Full-stack security engineering on Ford's DevSecOps platforms: front end, APIs, data and cloud, with CI/CD automation.",
+    tags:["DevSecOps","Full Stack","Security Engineering","CI/CD","Cloud"] },
+  { company:"Ernst & Young (EY)", role:"Senior Software Engineer", period:"Feb 2026 – Dec 2026", location:"Coimbatore, India", color:"#00C9A7",
+    desc:"Designed and built 6+ Java 21 / Spring Boot microservices and distributed systems with Swagger/OpenAPI REST APIs, plus Angular 18 front-end features, on Microsoft Azure with CI/CD through Azure DevOps. Prototyped automation with Azure AI Foundry and agentic AI.",
     tags:["Java 21","Spring Boot","Microservices","Angular 18","Azure","Azure DevOps"] },
   { company:"KGISL Technologies", role:"Junior Associate – Java Full Stack Developer", period:"Dec 2022 – Feb 2026", location:"Coimbatore, India", color:"#00C9A7",
     desc:"Built enterprise web applications for UAE insurance and government platforms. Designed a group claims workflow that cut settlement time by ~30%, bulk policy issuance (~1,000 policies per batch), and e-wallet, CyberSource and N-Genius payment workflows.",
@@ -110,7 +113,7 @@ function useScrollProgress(){
 
 /* ═══════════ UTILS ═══════════ */
 function triggerDownload(){
-  const t=`DHINESH V — Senior Software Engineer\njavadevdhinesh@gmail.com | 8754447528 | Coimbatore, India\nLinkedIn: linkedin.com/in/dhineshse | GitHub: github.com/Dhinesh-Se\n\nEXPERIENCE\nEY GDS — Senior Software Engineer | Feb 2026 – Present\nKGISL Technologies — Junior Associate, Java Full Stack Developer | Dec 2022 – Feb 2026\n\nSKILLS\nLanguages: Java 21/17/8, SQL, PL/SQL, TypeScript, JavaScript\nBackend: Spring Boot, Spring Framework, Spring MVC, Spring Security, REST APIs, JPA/Hibernate\nArchitecture & Distributed Systems: Microservices, Event-Driven Architecture, Apache Kafka, Redis, API Design\nFrontend: Angular 18+, React, TypeScript, HTML5, CSS3\nCloud & DevOps: Microsoft Azure, Docker, Kubernetes, Azure DevOps, CI/CD, Git\nDatabases: PostgreSQL, Oracle DB, MySQL, MongoDB\nAI: Azure AI Foundry, Agentic AI, GitHub Copilot\n\nPROJECTS\n1. Pharmaceutical Inventory Management System (EY GDS, Client: Pfizer) — Microservices, Kafka, Redis, PostgreSQL, Kubernetes, OAuth 2.0\n2. Free Zone Portal (Dubai Insurance) — Spring Boot, Angular, Microservices, Oracle\n3. Worker Health Insurance WHI (Dubai Insurance) — Angular, Java, Spring Boot, SOAP/XML\n4. Worker Protection Program WPP (Dubai Insurance) — Angular, Java, Spring Boot\n\nKEY ACHIEVEMENTS\n- Contributed to Pfizer distributed platform architecture (7 microservices, Kafka, Redis, API gateway)\n- Group claims workflow cut settlement time by ~30%\n- Bulk policy issuance (~1,000 policies per batch)\n- E-wallet, CyberSource and N-Genius payment workflows\n\nEDUCATION\nB.Tech – Information Technology (2018 – 2022)\nCoimbatore Institute of Engineering and Technology\nCertifications: Microsoft Azure Fundamentals (AZ-900), GitHub Copilot (GH-300)`;
+  const t=`DHINESH V — DevSecOps Full Stack Security Engineer\njavadevdhinesh@gmail.com | 8754447528 | Coimbatore, India\nLinkedIn: linkedin.com/in/dhineshse | GitHub: github.com/Dhinesh-Se\n\nEXPERIENCE\nFord Motor Company (Ford Business Solutions) — DevSecOps Full Stack Security Engineer | Dec 2026 – Present\nEY GDS — Senior Software Engineer | Feb 2026 – Dec 2026\nKGISL Technologies — Junior Associate, Java Full Stack Developer | Dec 2022 – Feb 2026\n\nSKILLS\nLanguages: Java 21/17/8, SQL, PL/SQL, TypeScript, JavaScript\nBackend: Spring Boot, Spring Framework, Spring MVC, Spring Security, REST APIs, JPA/Hibernate\nArchitecture & Distributed Systems: Microservices, Event-Driven Architecture, Apache Kafka, Redis, API Design\nFrontend: Angular 18+, React, TypeScript, HTML5, CSS3\nCloud & DevOps: Microsoft Azure, Docker, Kubernetes, Azure DevOps, CI/CD, Git\nDatabases: PostgreSQL, Oracle DB, MySQL, MongoDB\nAI: Azure AI Foundry, Agentic AI, GitHub Copilot\n\nPROJECTS\n1. Pharmaceutical Inventory Management System (EY GDS, Client: Pfizer) — Microservices, Kafka, Redis, PostgreSQL, Kubernetes, OAuth 2.0\n2. Free Zone Portal (Dubai Insurance) — Spring Boot, Angular, Microservices, Oracle\n3. Worker Health Insurance WHI (Dubai Insurance) — Angular, Java, Spring Boot, SOAP/XML\n4. Worker Protection Program WPP (Dubai Insurance) — Angular, Java, Spring Boot\n\nKEY ACHIEVEMENTS\n- Contributed to Pfizer distributed platform architecture (7 microservices, Kafka, Redis, API gateway)\n- Group claims workflow cut settlement time by ~30%\n- Bulk policy issuance (~1,000 policies per batch)\n- E-wallet, CyberSource and N-Genius payment workflows\n\nEDUCATION\nB.Tech – Information Technology (2018 – 2022)\nCoimbatore Institute of Engineering and Technology\nCertifications: Microsoft Azure Fundamentals (AZ-900), GitHub Copilot (GH-300)`;
   const b=new Blob([t],{type:"text/plain"});const u=URL.createObjectURL(b);
   const a=document.createElement("a");a.href=u;a.download="Dhinesh_V_Resume.txt";a.click();URL.revokeObjectURL(u);
 }
@@ -698,7 +701,7 @@ export default function Portfolio(){
         ::-webkit-scrollbar{width:4px;}::-webkit-scrollbar-track{background:${bgColor};}::-webkit-scrollbar-thumb{background:${ACC};border-radius:2px;}
         ::selection{background:rgba(255,230,0,.2);color:#fff;}
         .syne{font-family:'Syne',sans-serif;}.bebas{font-family:'Bebas Neue',sans-serif;}
-        .nav-link{position:relative;font-size:10.5px;letter-spacing:.04em;color:#888;text-transform:uppercase;transition:color .2s;white-space:nowrap;}
+        .nav-link{position:relative;font-size:10.5px;letter-spacing:.04em;color:#A0A6B8;text-transform:uppercase;transition:color .2s;white-space:nowrap;}
         .nav-link:hover,.nav-link.active{color:${ACC};}
         .nav-link::after{content:'';position:absolute;bottom:-4px;left:0;width:0;height:1px;background:${ACC};transition:width .3s;}
         .nav-link:hover::after,.nav-link.active::after{width:100%;}
@@ -706,7 +709,7 @@ export default function Portfolio(){
         .card:hover{border-color:rgba(255,230,0,.32);box-shadow:0 0 28px rgba(255,230,0,.06);}
         .tag{display:inline-block;padding:3px 9px;background:rgba(255,230,0,.07);border:1px solid rgba(255,230,0,.22);color:${ACC};font-size:10px;letter-spacing:.07em;border-radius:3px;}
         .section-label{font-size:10px;letter-spacing:.22em;color:${ACC};text-transform:uppercase;}
-        .section-h{font-family:'Syne',sans-serif;font-weight:800;font-size:clamp(28px,5vw,52px);line-height:1.05;color:#E8E8F0;}
+        .section-h{font-family:'Syne',sans-serif;font-weight:800;font-size:clamp(26px,5vw,52px);line-height:1.05;color:#E8E8F0;overflow-wrap:break-word;}
         .btn{display:inline-flex;align-items:center;gap:7px;padding:11px 22px;font-family:'DM Mono',monospace;font-size:12px;letter-spacing:.1em;text-transform:uppercase;border-radius:3px;border:2px solid;transition:all .22s;text-decoration:none;}
         .btn-primary{background:${ACC};color:#080810;border-color:${ACC};font-weight:500;}
         .btn-primary:hover{background:transparent;color:${ACC};}
@@ -721,6 +724,7 @@ export default function Portfolio(){
         .scanlines::after{content:'';position:absolute;inset:0;background:repeating-linear-gradient(0deg,transparent,transparent 2px,rgba(0,0,0,.12) 2px,rgba(0,0,0,.12) 4px);pointer-events:none;z-index:1;}
         .bar{display:block;width:24px;height:2px;background:#E8E8F0;border-radius:2px;transition:all .3s;}
         .reel-divider{display:flex;align-items:center;gap:12px;margin:0 0 40px;}
+        section{scroll-margin-top:84px;}
         .ticket{position:relative;}
         .ticket::before,.ticket::after{content:'';position:absolute;top:50%;width:16px;height:16px;border-radius:50%;background:var(--bg-color,#080810);transform:translateY(-50%);z-index:2;}
         .ticket::before{left:-9px;}.ticket::after{right:-9px;}
@@ -752,7 +756,7 @@ export default function Portfolio(){
         }
         .pulse{animation:pulse 2s infinite;}
         .float{animation:float 4s ease-in-out infinite;}
-        @media(max-width:768px){.hide-mobile{display:none!important;}.btn{padding:10px 16px;font-size:11px;}}
+        @media(max-width:768px){.hide-mobile{display:none!important;}.btn{padding:10px 16px;font-size:11px;}.section-h{font-size:clamp(22px,6.4vw,34px);letter-spacing:-.01em;overflow-wrap:normal;}}
         .hero-3d-desktop{display:none;}
         @media(min-width:1200px){.hero-3d-desktop{display:block;position:absolute;right:clamp(24px,5vw,96px);top:50%;transform:translateY(-54%);z-index:1;}}
         @media(min-width:769px){.hide-desktop{display:none!important;}}
@@ -762,7 +766,7 @@ export default function Portfolio(){
       <TopNavigation scrolled={scrolled} menuOpen={menuOpen} setMenuOpen={setMenuOpen} active={active} navLinks={NAV_LINKS} scrollTo={scrollTo} accentColor={ACC} matrixOn={matrixOn} onToggleMatrix={()=>setMatrixOn(o=>!o)} onOpenCommand={()=>setCmdOpen(true)} DlBtn={DlBtn} quotes={MOVIE_QUOTES} isMobile={isMobile} bankaiOn={bankaiOn} onToggleBankai={toggleBankai}/>
 
       {/* ── HERO ── */}
-      <section id="about" className="dot-grid scanlines" style={{minHeight:"100vh",display:"flex",alignItems:"center",padding:"100px clamp(20px,7vw,120px) 72px",position:"relative",overflow:"hidden"}}>
+      <section id="about" className="dot-grid scanlines" style={{minHeight:"100vh",display:"flex",alignItems:"center",padding:"104px clamp(20px,7vw,120px) 104px",position:"relative",overflow:"hidden"}}>
         <ParticleBg animeTheme={animeTheme} bankaiOn={bankaiOn}/>
         <div className="float" style={{position:"absolute",top:"-20%",left:"28%",width:"40vw",height:"80vh",background:"radial-gradient(ellipse at center,rgba(255,230,0,.042) 0%,transparent 65%)",pointerEvents:"none",zIndex:1}}/>
         <div style={{maxWidth:980,width:"100%",position:"relative",zIndex:2}}>
@@ -779,11 +783,11 @@ export default function Portfolio(){
           </h1>
           <div style={{display:"flex",alignItems:"center",gap:14,marginBottom:20,flexWrap:"wrap"}}>
             <div style={{width:36,height:2,background:ACC,flexShrink:0}}/>
-            <p style={{fontSize:"clamp(12px,1.8vw,15px)",color:"#888",letterSpacing:".08em",textTransform:"uppercase"}}>
-              Senior Software Engineer <span style={{color:ACC}}>@</span> Ernst & Young · Distributed Systems & Architecture
+            <p style={{fontSize:"clamp(12px,1.8vw,15px)",color:"#B4BACC",letterSpacing:".08em",textTransform:"uppercase",maxWidth:"min(100%,780px)"}}>
+              DevSecOps Full Stack Security Engineer <span style={{color:ACC}}>@</span> Ford Motor Company · Distributed Systems & Architecture
             </p>
           </div>
-          <p style={{fontSize:"clamp(13px,1.5vw,15px)",color:"#888",maxWidth:580,lineHeight:1.9,marginBottom:36,fontWeight:300,minHeight:48}}>
+          <p style={{fontSize:"clamp(13px,1.5vw,15px)",color:"#AEB4C6",maxWidth:620,lineHeight:1.95,marginBottom:36,fontWeight:300,minHeight:48}}>
             <Typewriter text="Close to 4 years designing event-driven microservices and distributed systems in Java 21 · Spring Boot · Angular, cloud-native on Azure. Contributed to the high-level architecture of a Pfizer pharma platform — 7 microservices, Kafka, Redis, OAuth 2.0 gateway." delay={.2}/>
           </p>
           <div style={{display:"flex",gap:10,flexWrap:"wrap",marginBottom:20}}>
@@ -802,15 +806,15 @@ export default function Portfolio(){
             {[[4,"","Years Experience","~"],[7,"","Pfizer Microservices",""],[30,"%","Faster Claims",""],[1000,"","Policies per Batch",""]].map(([n,s,l,pfx])=>(
               <div key={l}>
                 <div className="syne" style={{fontWeight:800,fontSize:"clamp(22px,3.5vw,40px)",color:ACC}}>{pfx}<Counter to={n} suffix={s} dur={1800}/></div>
-                <div style={{fontSize:10,color:"#444",letterSpacing:".1em",textTransform:"uppercase",marginTop:2}}>{l}</div>
+                <div style={{fontSize:10,color:"#9BA1B4",letterSpacing:".1em",textTransform:"uppercase",marginTop:6}}>{l}</div>
               </div>
             ))}
           </div>
           {isMobile&&<div style={{display:"flex",justifyContent:"center",marginTop:44,marginBottom:56}}><HeroCube3D isMobile={true}/></div>}
         </div>
         <div className="hero-3d-desktop"><HeroCube3D isMobile={false}/></div>
-        <div style={{position:"absolute",bottom:28,left:"50%",transform:"translateX(-50%)",display:"flex",flexDirection:"column",alignItems:"center",gap:6,zIndex:2}}>
-          <span style={{fontSize:9,letterSpacing:".2em",color:"#444",textTransform:"uppercase"}}>scroll</span>
+        <div className="hide-mobile" style={{position:"absolute",bottom:30,left:"50%",transform:"translateX(-50%)",display:"flex",flexDirection:"column",alignItems:"center",gap:6,zIndex:2}}>
+          <span style={{fontSize:9,letterSpacing:".2em",color:"#8A8A9A",textTransform:"uppercase"}}>scroll</span>
           <div style={{width:1,height:36,background:`linear-gradient(to bottom,${ACC},transparent)`,animation:"pulse 2s infinite"}}/>
         </div>
       </section>
@@ -823,7 +827,7 @@ export default function Portfolio(){
         </FadeIn>
         <div style={{display:"grid",gridTemplateColumns:isMobile?"1fr":"1fr 1fr",gap:20,marginBottom:24}}>
           <FadeIn from="left">
-            <TerminalCard lines={["$ whoami","// Dhinesh V — Senior Software Engineer","","$ cat stack.json","","> Backend:      Java 21, Spring Boot, REST APIs","> Architecture: Microservices, Kafka, Redis, API Design","> Frontend:     Angular 18, React, TypeScript","> Data:         PostgreSQL, Oracle, MySQL, MongoDB","> Cloud/DevOps: Azure, Docker, Kubernetes, CI/CD","> AI:           Azure AI Foundry, GitHub Copilot","","$ echo status","> Available & Building Great Things ✓"]} style={{height:"100%"}}/>
+            <TerminalCard lines={["$ whoami","// Dhinesh V — DevSecOps Full Stack Security Engineer","","$ cat stack.json","","> Backend:      Java 21, Spring Boot, REST APIs","> Architecture: Microservices, Kafka, Redis, API Design","> Frontend:     Angular 18, React, TypeScript","> Data:         PostgreSQL, Oracle, MySQL, MongoDB","> Cloud/DevOps: Azure, Docker, Kubernetes, CI/CD","> AI:           Azure AI Foundry, GitHub Copilot","","$ echo status","> Available & Building Great Things ✓"]} style={{height:"100%"}}/>
           </FadeIn>
           <FadeIn from="right">
             <div className="card" style={{padding:"22px 24px",height:"100%"}}>
@@ -833,11 +837,11 @@ export default function Portfolio(){
                   <span style={{fontSize:15,lineHeight:1.4}}>{ic}</span>
                   <div>
                     <div style={{fontSize:12,color:"#E8E8F0",fontWeight:500,marginBottom:2}}>{h}</div>
-                    <div style={{fontSize:11,color:"#777",lineHeight:1.6}}>{d}</div>
+                    <div style={{fontSize:12,color:"#A9AFC0",lineHeight:1.65}}>{d}</div>
                   </div>
                 </div>
               ))}
-              <button data-hover onClick={()=>document.getElementById("architecture")?.scrollIntoView({behavior:"smooth"})} className="btn btn-outline" style={{marginTop:14,fontSize:10,padding:"7px 12px",width:"100%",justifyContent:"center"}}>See it applied — Pfizer platform ↓</button>
+              <button data-hover onClick={()=>{const b=document.getElementById("arch-diagram-toggle");if(b&&b.getAttribute("aria-expanded")==="false")b.click();document.getElementById("architecture")?.scrollIntoView({behavior:"smooth"});}} className="btn btn-outline" style={{marginTop:14,fontSize:10,padding:"7px 12px",width:"100%",justifyContent:"center"}}>See it applied — Pfizer platform ↓</button>
             </div>
           </FadeIn>
         </div>
@@ -875,12 +879,12 @@ export default function Portfolio(){
                       <h3 className="syne" style={{fontWeight:700,fontSize:"clamp(15px,2.5vw,19px)",color:"#E8E8F0"}}>{exp.company}</h3>
                       <div style={{color:exp.color,fontSize:12,marginTop:2}}>{exp.role}</div>
                     </div>
-                    <div style={{textAlign:"right"}}>
-                      <div style={{fontSize:11,color:"#444"}}>{exp.period}</div>
-                      <div style={{fontSize:10,color:"#444",marginTop:2}}>📍 {exp.location}</div>
+                    <div style={{textAlign:isMobile?"left":"right"}}>
+                      <div style={{fontSize:11,color:"#9BA1B4",letterSpacing:".04em"}}>{exp.period}</div>
+                      <div style={{fontSize:11,color:"#9BA1B4",marginTop:2}}>📍 {exp.location}</div>
                     </div>
                   </div>
-                  <p style={{color:"#888",fontSize:13,lineHeight:1.75,margin:"10px 0 14px"}}>{exp.desc}</p>
+                  <p style={{color:"#A9AFC0",fontSize:13,lineHeight:1.8,margin:"12px 0 16px"}}>{exp.desc}</p>
                   <div style={{display:"flex",flexWrap:"wrap",gap:6}}>
                     {exp.tags.map(t=><span key={t} className="tag">{t}</span>)}
                   </div>
@@ -904,9 +908,9 @@ export default function Portfolio(){
                 <div style={{position:"absolute",top:0,right:0,background:ACC,color:"#080810",fontSize:9,fontWeight:700,letterSpacing:".12em",padding:"4px 12px",fontFamily:"'DM Mono',monospace",zIndex:3}}>{p.genre}</div>
                 <div className="pop" style={{display:"flex",alignItems:"flex-start",gap:14,marginBottom:14,flexWrap:"wrap",paddingTop:8}}>
                   <span style={{fontSize:28,lineHeight:1,flexShrink:0}}>{p.icon}</span>
-                  <div style={{flex:1,minWidth:0}}>
+                  <div style={{flex:1,minWidth:0,paddingRight:isMobile?64:0}}>
                     <h3 className="bebas" style={{fontSize:"clamp(22px,3.5vw,34px)",letterSpacing:".04em",color:"#E8E8F0",lineHeight:1}}>{p.name}</h3>
-                    <div style={{color:"#8A8A9C",fontSize:11,marginTop:3}}>{p.client} · {p.period} · {p.rating}</div>
+                    <div style={{color:"#A6ACBE",fontSize:11.5,marginTop:4}}>{p.client} · {p.period} · {p.rating}</div>
                   </div>
                 </div>
                 <div className="pop-sm" style={{display:"flex",flexWrap:"wrap",gap:6,marginBottom:14}}>
@@ -914,13 +918,13 @@ export default function Portfolio(){
                 </div>
                 <ul style={{listStyle:"none",display:"grid",gridTemplateColumns:isMobile?"1fr":"repeat(2,1fr)",gap:"6px 20px"}}>
                   {p.highlights.map((h,j)=>(
-                    <li key={j} style={{display:"flex",gap:8,alignItems:"flex-start",color:"#888",fontSize:12,lineHeight:1.65}}>
+                    <li key={j} style={{display:"flex",gap:8,alignItems:"flex-start",color:"#A9AFC0",fontSize:12.5,lineHeight:1.7}}>
                       <span style={{color:ACC,marginTop:2,flexShrink:0,fontSize:9}}>▸</span>{h}
                     </li>
                   ))}
                 </ul>
                 {p.name.startsWith("Pharmaceutical")&&(
-                  <button data-hover onClick={()=>document.getElementById("architecture")?.scrollIntoView({behavior:"smooth"})} className="btn btn-outline" style={{marginTop:16,fontSize:11,padding:"8px 14px"}}>View architecture ↓</button>
+                  <button data-hover onClick={()=>{const b=document.getElementById("arch-diagram-toggle");if(b&&b.getAttribute("aria-expanded")==="false")b.click();document.getElementById("architecture")?.scrollIntoView({behavior:"smooth"});}} className="btn btn-outline" style={{marginTop:16,fontSize:11,padding:"8px 14px"}}>View architecture ↓</button>
                 )}
               </TiltCard>
             </FadeIn>
@@ -941,7 +945,7 @@ export default function Portfolio(){
                 <div style={{position:"absolute",top:-10,right:-8,fontSize:60,opacity:.04,pointerEvents:"none"}}>{a.icon}</div>
                 <div className="pop" style={{fontSize:30,marginBottom:12}}>{a.icon}</div>
                 <h3 className="syne" style={{fontWeight:700,fontSize:14,marginBottom:8,color:ACC}}>{a.title}</h3>
-                <p style={{color:"#888",fontSize:12,lineHeight:1.75}}>{a.desc}</p>
+                <p style={{color:"#A9AFC0",fontSize:12.5,lineHeight:1.75}}>{a.desc}</p>
               </TiltCard>
             </FadeIn>
           ))}
@@ -1041,7 +1045,7 @@ export default function Portfolio(){
               "In a world of enterprise software..."
             </h3>
             <p style={{color:"#888",lineHeight:1.85,fontSize:13,marginBottom:16}}>
-              <span style={{color:ACC}}>One developer</span> built insurance platforms at scale, contributed to the architecture of a <span style={{color:ACC}}>Kafka-based pharma platform for Pfizer</span>, and keeps shipping secure fintech experiences across Dubai and India. Now at <span style={{color:ACC}}>Ernst & Young</span>, the next chapter begins.
+              <span style={{color:ACC}}>One developer</span> built insurance platforms at scale, contributed to the architecture of a <span style={{color:ACC}}>Kafka-based pharma platform for Pfizer</span>, and keeps shipping secure fintech experiences across Dubai and India. Now at <span style={{color:ACC}}>Ford Motor Company</span>, building the security side of that work.
             </p>
             <p style={{color:"#555",fontSize:12,fontStyle:"italic",marginBottom:20}}>"Every passing minute is another chance to turn it all around." — Vanilla Sky</p>
             <div style={{display:"flex",gap:10,flexWrap:"wrap"}}>
@@ -1105,7 +1109,7 @@ export default function Portfolio(){
       <footer style={{padding:"22px clamp(20px,7vw,120px)",borderTop:"1px solid rgba(255,230,0,.08)",display:"flex",justifyContent:"space-between",alignItems:"center",flexWrap:"wrap",gap:10,flexDirection:isMobile?"column":"row",textAlign:isMobile?"center":"left"}}>
         <span className="syne" style={{fontWeight:800,color:ACC,fontSize:19}}>DV.</span>
         <div style={{display:"flex",flexDirection:"column",alignItems:"center",gap:4}}>
-          <span style={{color:"#444",fontSize:11}}>© 2026 Dhinesh V · Senior Software Engineer @ EY</span>
+          <span style={{color:"#9BA1B4",fontSize:11}}>© 2026 Dhinesh V · DevSecOps Full Stack Security Engineer @ Ford</span>
           <span style={{fontSize:10,color:"rgba(255,255,255,.12)"}}>🎬 A portfolio directed with passion · Try ↑↑↓↓←→←→BA 🎮</span>
         </div>
         <DlBtn cls="btn btn-outline" style={{padding:"6px 14px",fontSize:10}}/>
