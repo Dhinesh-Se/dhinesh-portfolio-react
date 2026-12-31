@@ -5,6 +5,7 @@ import TopNavigation from "./components/TopNavigation";
 import ArchitectureSection from "./components/ArchitectureSection";
 import AiChat from "./components/AiChat";
 import ContactForm from "./components/ContactForm";
+import GitHubPulseCard from "./components/GitHubPulseCard";
 /* ═══════════ DATA ═══════════ */
 const NAV_LINKS = ["About","Skills","Architecture","Experience","Projects","Achievements","Anime Dimension","Cinema Lab","Contact"];
 const toId = l => l.toLowerCase().replace(/\s+/g,"-");
@@ -462,33 +463,6 @@ function KonamiEaster({onClose}){
         </div>
         <p style={{marginTop:24,fontSize:11,color:"rgba(255,255,255,.2)",fontFamily:"'DM Mono',monospace"}}>Click anywhere to close</p>
       </div>
-    </div>
-  );
-}
-
-function GitHubStats(){
-  const[data,setData]=useState(null);
-  useEffect(()=>{fetch("https://api.github.com/users/Dhinesh-Se").then(r=>r.json()).then(d=>setData(d)).catch(()=>{});},[]);
-  const[r,v]=useInView(.2);
-  const stats=data?[{label:"Public Repos",val:data.public_repos??0,icon:"📦"},{label:"Followers",val:data.followers??0,icon:"👥"},{label:"Following",val:data.following??0,icon:"🔗"}]:[{label:"Public Repos",val:6,icon:"📦"},{label:"Followers",val:12,icon:"👥"},{label:"Following",val:8,icon:"🔗"}];
-  return(
-    <div ref={r} style={{background:"rgba(255,255,255,.025)",border:"1px solid rgba(255,255,255,.08)",borderRadius:6,padding:"22px 24px",opacity:v?1:0,transform:v?"translateY(0)":"translateY(20px)",transition:"opacity .6s ease,transform .6s ease"}}>
-      <div style={{display:"flex",alignItems:"center",gap:10,marginBottom:18}}>
-        <span style={{fontSize:18}}>🐙</span>
-        <span style={{fontFamily:"'Syne',sans-serif",fontWeight:700,fontSize:14,color:"#E8E8F0"}}>GitHub Stats</span>
-        <span style={{marginLeft:"auto",fontSize:10,color:data?"#00C9A7":"rgba(255,255,255,.3)",fontFamily:"'DM Mono',monospace"}}>{data?"● LIVE":"● OFFLINE"}</span>
-      </div>
-      <div style={{display:"flex",gap:14,flexWrap:"wrap"}}>
-        {stats.map(s=>(
-          <div key={s.label} style={{flex:1,minWidth:80,textAlign:"center",background:"rgba(255,255,255,.03)",borderRadius:4,padding:"12px 8px",border:"1px solid rgba(255,255,255,.06)"}}>
-            <div style={{fontSize:22,marginBottom:4}}>{s.icon}</div>
-            <div style={{fontFamily:"'Syne',sans-serif",fontWeight:800,fontSize:22,color:ACC}}>{s.val}</div>
-            <div style={{fontSize:9,color:"rgba(255,255,255,.35)",letterSpacing:".08em",textTransform:"uppercase",marginTop:2}}>{s.label}</div>
-          </div>
-        ))}
-      </div>
-      {data?.bio&&<p style={{fontFamily:"'DM Mono',monospace",fontSize:11,color:"rgba(255,255,255,.35)",marginTop:14,lineHeight:1.6,borderTop:"1px solid rgba(255,255,255,.06)",paddingTop:12}}>{data.bio}</p>}
-      <a href="https://github.com/Dhinesh-Se" target="_blank" rel="noreferrer" data-hover style={{display:"inline-flex",alignItems:"center",gap:6,marginTop:14,fontSize:11,color:ACC,fontFamily:"'DM Mono',monospace",textDecoration:"none",letterSpacing:".05em"}}>View on GitHub ↗</a>
     </div>
   );
 }
@@ -964,7 +938,7 @@ export default function Portfolio(){
               <div style={{display:"flex",flexWrap:"wrap",gap:6}}><span className="tag">Microsoft Azure Fundamentals (AZ-900)</span><span className="tag">GitHub Copilot (GH-300)</span></div>
             </div>
           </FadeIn>
-          <FadeIn from="right"><GitHubStats/></FadeIn>
+          <FadeIn from="right"><GitHubPulseCard accent={ACC} isMobile={isMobile}/></FadeIn>
         </div>
       </section>
 
